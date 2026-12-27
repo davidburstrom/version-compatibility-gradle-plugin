@@ -6,7 +6,7 @@ plugins {
     id("com.diffplug.spotless") version "8.4.0"
     id("info.solidsoft.pitest") version "1.19.0" apply false
     id("com.github.ben-manes.versions") version "0.53.0"
-    id("net.ltgt.errorprone") version "5.1.0" apply false
+    id("net.ltgt.errorprone") version "5.2.0" apply false
 }
 
 val errorProneVersion = "2.38.0"
